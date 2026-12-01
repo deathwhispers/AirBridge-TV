@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">AirBridge TV</string>
+    <string name="default_device_name">华为智慧屏 · AirBridge</string>
+    <string name="tagline_subtitle">极速 4K / 8K 零转码投屏接收端 · 华为智慧屏 SE 专配</string>
+    <string name="protocol_airplay">AirPlay 隔空播放</string>
+    <string name="protocol_dlna">DLNA / UPnP</string>
+    <string name="protocol_webcast">扫码极速直传</string>
+    <string name="status_ready">在线就绪</string>
+    <string name="status_starting">启动中</string>
+    <string name="status_offline">未连局域网</string>
+    <string name="action_rename">修改设备名</string>
+    <string name="action_test_cast">本机测试 / 链接投屏</string>
+    <string name="action_retry_network">重新检测网络</string>
+    <string name="action_stop_cast">停止投屏</string>
+    <string name="action_play_pause">播放或暂停</string>
+    <string name="action_seek_back">快退 15 秒</string>
+    <string name="action_seek_forward">快进 15 秒</string>
+    <string name="action_volume_down">降低音量</string>
+    <string name="action_volume_up">提高音量</string>
+    <string name="action_dismiss">知道了</string>
+    <string name="cd_qr_code">iPhone 扫码直投二维码</string>
+    <string name="cd_cinema_backdrop">影院暗色背景</string>
+    <string name="cd_cast_photo">投屏照片全屏预览</string>
+    <string name="cd_audio_disc">音频播放图标</string>
+</resources>

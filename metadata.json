@@ -1,0 +1,6 @@
+{
+  "name": "AirBridge TV",
+  "description": "Zero-GMS Android TV & Huawei Smart Screen SE AirPlay, DLNA, and high-speed 4K/8K iPhone casting receiver MVP",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
